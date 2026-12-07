@@ -10,6 +10,12 @@
 
 Use it to research a question and inspect its sources, fetch public documentation while coding, or turn a public article into Markdown for further analysis. It is not a browser automation service: authenticated pages and JavaScript rendering are outside its scope.
 
+## Start here
+
+- **Need a search backend?** Follow the [Docker Compose quick start](https://github.com/Arbolencio/mcp-web-engine/blob/v1.2.2/docs/local-stack.md) to start MCP Web Engine and SearXNG together.
+- **Already run SearXNG?** Use the [npm quick start](#npm-quick-start) to connect Claude Desktop, Cursor or VS Code, or use the [PyPI install](#pypi-installation-without-npm) if you prefer Python. Set `SEARXNG_URL` to your backend.
+- **Just want to try fetching or Markdown extraction?** Follow the client setup above; `fetch_url` and `extract_markdown` work without SearXNG. Only `web_search` needs it.
+
 ## Contents
 
 - [Tools](#tools)
